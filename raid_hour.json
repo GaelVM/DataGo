@@ -1,0 +1,101 @@
+[
+    {
+        "name": "Tornadus (Therian Forme)",
+        "start": "2026-12-30T18:00:00.000",
+        "end": "2026-12-30T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Thundurus (Therian Forme)",
+        "start": "2026-12-30T18:00:00.000",
+        "end": "2026-12-30T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "and Landorus (Therian Forme)",
+        "start": "2026-12-30T18:00:00.000",
+        "end": "2026-12-30T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Mega Latios",
+        "start": "2027-01-06T18:00:00.000",
+        "end": "2027-01-06T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Mega Latias",
+        "start": "2027-01-13T18:00:00.000",
+        "end": "2027-01-13T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Raikou",
+        "start": "2027-01-20T18:00:00.000",
+        "end": "2027-01-20T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Entei",
+        "start": "2027-01-20T18:00:00.000",
+        "end": "2027-01-20T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "and Suicune",
+        "start": "2027-01-20T18:00:00.000",
+        "end": "2027-01-20T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    },
+    {
+        "name": "Reshiram",
+        "start": "2027-01-27T18:00:00.000",
+        "end": "2027-01-27T19:00:00.000",
+        "extraData": {
+            "generic": {
+                "hasSpawns": false,
+                "hasFieldResearchTasks": false
+            }
+        }
+    }
+]
